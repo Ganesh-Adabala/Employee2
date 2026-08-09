@@ -1,0 +1,3 @@
+Ganesh 1000
+Ramesh 2000
+Supriya 3000
